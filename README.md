@@ -11,9 +11,9 @@
 
 # advnt-vision-9b
 
-**Open-weights, zero-OCR mobile GUI grounding (`Qwen3.5-9B` fine-tune) that runs locally in 6.6 GiB VRAM.**
+**Open-weights, zero-OCR mobile find-and-act model (`Qwen3.5-9B` fine-tune) that runs locally in 6.6 GiB VRAM.**
 
-`advnt-vision-9b` takes a **raw iOS or Android screenshot** and a natural-language instruction, and returns exact normalized `[x, y]` tap coordinates and structured mobile actions in **~700 ms** on a single consumer GPU — with **no OCR step**, **no drawn bounding boxes**, and **no accessibility tree**.
+`advnt-vision-9b` is not just a button-finder — give it a goal and a **raw iOS or Android screenshot**, and it decides what action to take next (`tap`, `double_tap`, `long_press`, `type`, `clear_field`, `swipe_*`, `home`, `wait`, `done`) and outputs exact normalized `[x, y]` tap coordinates in **~700 ms** on a single consumer GPU — with **no OCR step**, **no drawn bounding boxes**, and **no accessibility tree**.
 
 ### Highlights
 
